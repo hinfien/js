@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Заявка на вступ до партії Слуга Народу</title>
+  <link rel="stylesheet" href="style.css" type="text/css">
+</head>
+<body>
+<main class="card">
+  <p class="brand">CH16</p>
+  <h1>Заявка на вступ до партії Слуга Народу</h1>
+  <p class="subtitle">Вступай в партію Володимира Зеленського прям зараз (не штурм)</p>
+
+  <form id="application-form" novalidate>
+    <div class="field">
+      <label for="fullname">Ім'я користувача</label>
+      <input id="fullname" type="text" placeholder="Наприклад, Олексій" autocomplete="name">
+      <small id="fullname-error" class="error"></small>
+    </div>
+
+    <div class="field">
+      <label for="email">Електронна пошта</label>
+      <input id="email" type="email" placeholder="name@example.com" autocomplete="email">
+      <small id="email-error" class="error"></small>
+    </div>
+
+    <div class="field">
+      <label for="position">Посада</label>
+      <input id="position" type="text" placeholder="Наприклад, Міністр" autocomplete="organization-title">
+      <small id="position-error" class="error"></small>
+    </div>
+
+    <div class="field">
+      <label for="application-code">Код заяви</label>
+      <input id="application-code" type="text" placeholder="Наприклад, CH16" autocomplete="off">
+      <small id="code-error" class="error"></small>
+    </div>
+
+    <div class="field">
+      <label class="terms">
+        <input id="terms" type="checkbox">
+        Погоджуюся з умовами користування
+      </label>
+      <small id="terms-error" class="error"></small>
+    </div>
+
+    <button class="submit" type="submit">Подати заявку</button>
+    <p id="result"></p>
+  </form>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
